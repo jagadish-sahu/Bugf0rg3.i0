@@ -27,7 +27,7 @@
   * In `/api/admin/flag` 
 
 
-* Hint : **JWT**
+* Hint : **JWT**  Lab variant: cheesy-007
 
   * copy the token after login
   * Use Hashcat ; `hashcat -a 0 -m 16500 'TOKEN_VALUE' /home/rockyou.txt`
