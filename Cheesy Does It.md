@@ -26,3 +26,12 @@
   * Paste in local storage token and refresh
   * In `/api/admin/flag` 
 
+
+* Hint : **JWT**
+
+  * copy the token after login
+  * Use Hashcat ; `hashcat -a 0 -m 16500 'TOKEN_VALUE' /home/rockyou.txt`
+  * Use JWT debugger and change to `"id": 1, "username": "admin", "role": "admin"`
+  * paste the output in token and refresh and flag found in `/api/admin/stats` : `x-flag:`
+ 
+ 
