@@ -35,3 +35,10 @@
   * paste the output in token and refresh and flag found in `/api/admin/stats` : `x-flag:`
  
  
+* Hint : **Reorder some food.**
+
+  * Given 20% off your first order with code `FOUNDERS20`
+  * Place a order with discount code
+  * Go back and reorder
+  * Set `Content-Type` : `application/json` and ` {"coupon_code":"FOUNDERS20"} ` and get flag
+
