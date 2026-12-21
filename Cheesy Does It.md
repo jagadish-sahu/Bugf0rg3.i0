@@ -27,7 +27,7 @@
   * In `/api/admin/flag` 
 
 
-* Hint : **JWT**  Lab variant: cheesy-007
+* Hint : **JWT**  Lab variant: `cheesy-007`
 
   * copy the token after login
   * Use Hashcat ; `hashcat -a 0 -m 16500 'TOKEN_VALUE' /home/rockyou.txt`
@@ -35,7 +35,7 @@
   * paste the output in token and refresh and flag found in `/api/admin/stats` : `x-flag:`
  
  
-* Hint : **Reorder some food.**
+* Hint : **Reorder some food.**  Lab variant: `cheesy-010`
 
   * Given 20% off your first order with code `FOUNDERS20`
   * Place a order with discount code
