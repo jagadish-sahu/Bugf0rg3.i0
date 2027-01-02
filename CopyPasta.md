@@ -21,3 +21,10 @@
   * Create a snippet and create token `/api/tokens`
   * Use `X-API-Key` use documentation reader key to generate another token
   * Use this token for `X-API-Key` to `GET /api/snippets` and get flag
+
+* Hint : **Is that really your email?** - Lab variant: `copypasta-016`
+
+  * Sign up and logout and now use `Sign in with DevID`
+  * Go to profile and to admin profile by `/admin` 
+  * Copy admin email and log out
+  * Again use `Sign in with DevID` and `Manage your DevID profile` and change to admin email and Authorize 
